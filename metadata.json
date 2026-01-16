@@ -1,0 +1,5 @@
+{
+  "name": "Laboratorio R-QNT",
+  "description": "A scientific research tool for simulating Relational Quantum Networks (R-QNT), featuring 3D topological visualization, coherence validation, and AI-driven physical analysis.",
+  "requestFramePermissions": []
+}
